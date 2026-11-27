@@ -1,0 +1,55 @@
+# Monitoreo de Sistemas Distribuidos
+
+Material completo de la materia **Monitoreo de Sistemas Distribuidos**, dictada por primera vez en el 2º cuatrimestre de 2026 en el Departamento de Computación de la Facultad de Ciencias Exactas y Naturales (UBA).
+
+La idea de publicarlo es que cualquiera pueda **reutilizarlo, adaptarlo y mejorarlo**: otros docentes, alumnos que quieran repasar, o equipos que necesiten una introducción ordenada al monitoreo y la observabilidad.
+
+## Para quién es
+
+- **Alumnos:** último año de la Licenciatura en Ciencias de la Computación. Se asume que ya cursaron Teoría de las Comunicaciones (plan viejo) o Redes de Comunicaciones y Cómputo Distribuidos (plan nuevo).
+- **Formato original:** 8 clases presenciales de 3 hs (teoría + laboratorio), ~30 alumnos, y un examen final escrito.
+- **Stack:** open source (Zabbix, Prometheus, Grafana, OpenTelemetry, Jaeger, OpenSearch), con referencias a herramientas comerciales y al landscape de la CNCF.
+
+## Contenido
+
+```
+MSD/
+├── clases/        slides de cada día (PDF)
+├── labs/          guías de laboratorio para alumnos
+├── examen/        examen final tomado (dos temas) y respuestas de referencia
+├── backstage/     cómo reproducir los entornos de laboratorio (en construcción)
+└── LECTURAS.md    lecturas y reportes recomendados, por día
+```
+
+### Clases
+
+| Día | Fecha | Temas | Lab |
+|---|---|---|---|
+| [1](clases/dia-1/) | 10/08 | Introducción, categorías de monitoreo, ¿por qué fallan las cosas?, métricas | [Monitoreo en Internet](labs/dia1-internet/) |
+| [2](clases/dia-2/) | 24/08 | SNMP, Stack TI (parte 1), logs | [Zabbix, parte 1](labs/zabbix/) |
+| [3](clases/dia-3/) | 31/08 | Perspectiva del usuario, métricas de negocio, centralización de alertas (MoM) | [Zabbix, parte 2](labs/zabbix/) |
+| [4](clases/dia-4/) | 07/09 | Sesiones y trazas, OpenTelemetry, MoM (parte 2) | [OpenTelemetry: trazas](labs/otel-collector/) |
+| [5](clases/dia-5/) | 14/09 | SRE, algoritmos (baseline, anomalías, forecasting), capacity planning, observabilidad | [OTel Demo: recorrido](labs/otel-telescope/) |
+| [6](clases/dia-6/) | 28/09 | Chaos Engineering, empresas, AIOps | — |
+| [7](clases/dia-7/) | 05/10 | Visitas de empresas: responsables de monitoreo y operaciones de retail, energía y banca | — |
+| [8](clases/dia-8/) | 19/10 | Landscape de herramientas, analistas de mercado, agentes y monitoreo | — |
+| [Examen](examen/2026-2C/) | 26/10 | 20 preguntas de múltiple choice + 6 preguntas abiertas, dos temas equivalentes | — |
+
+## Cómo usarlo
+
+- **Para dictar la materia:** las slides siguen el orden en que se dieron las clases. Los labs de Zabbix y OpenTelemetry necesitan un servidor compartido; en [`backstage/`](backstage/) está (o va a estar) cómo armarlo.
+- **Para estudiar por tu cuenta:** el lab del Día 1 no necesita infraestructura. El de OTel Demo lo podés levantar en tu máquina con Docker (ver la [documentación oficial](https://opentelemetry.io/docs/demo/)).
+- Las guías de lab traen las IPs del entorno de la facultad. Reemplazalas por las de tu entorno.
+
+## Contribuir
+
+Correcciones, mejoras o labs nuevos son bienvenidos: abrí un *issue* o mandá un *pull request*. Si lo usás en otra institución, contame. Me interesa saber cómo te fue.
+
+## Licencia
+
+<!-- TODO: definir. Propuesta: CC BY-SA 4.0 para el contenido (slides, guías, examen) y MIT para código y configs. -->
+Ver [LICENSE](../LICENSE).
+
+## Autor
+
+Jorge Xifra, Departamento de Computación, FCEyN-UBA.

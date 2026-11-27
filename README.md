@@ -1,9 +1,7 @@
 # Cursos
 
-Como organizar?
+Material de los cursos que dicto, publicado para que se pueda reutilizar y mejorar.
 
-PDf de las clases.
-lo compartido cada dia.. con otras cosas...
-el Lab..
-y el backstage?
-las guias para docente... para replicar entorno
+| Curso | Institución | Edición |
+|---|---|---|
+| [Monitoreo de Sistemas Distribuidos](MSD/) | Departamento de Computación, FCEyN-UBA | 2º cuatrimestre 2026 |

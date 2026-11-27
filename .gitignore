@@ -55,3 +55,6 @@ Backups.backupdb
 .MobileBackups.trash
 MobileBackups.trash
 tmbootpicker.efi
+
+# Material que NO se publica (credenciales, PDFs de terceros)
+_no_publicar/
