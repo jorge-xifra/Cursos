@@ -47,8 +47,9 @@ Correcciones, mejoras o labs nuevos son bienvenidos: abrí un *issue* o mandá u
 
 ## Licencia
 
-<!-- TODO: definir. Propuesta: CC BY-SA 4.0 para el contenido (slides, guías, examen) y MIT para código y configs. -->
-Ver [LICENSE](../LICENSE).
+- **Contenido** (slides, guías de laboratorio, examen y textos): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Podés usarlo, adaptarlo y redistribuirlo, también con fines comerciales, siempre que cites la fuente y compartas lo que derives bajo la misma licencia. Texto completo en [LICENSE](../LICENSE).
+- **Código** (configs, scripts y ejemplos): [MIT](../LICENSE-CODE).
+- **Material de terceros:** los reportes y papers incluidos en las carpetas de las clases conservan la licencia de sus autores. No están cubiertos por las licencias de arriba.
 
 ## Autor
 
