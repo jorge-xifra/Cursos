@@ -1,6 +1,6 @@
 # Lecturas recomendadas
 
-Reportes y papers que se usaron en clase. No están en el repo porque son de sus autores: acá van los links a las fuentes oficiales. Algunos piden registrarse para descargarlos.
+Material complementario: algunos PDFs están en la carpeta de cada clase; acá van los links a las fuentes oficiales. Algunos piden registrarse para descargarlos.
 
 ## Día 3: perspectiva del usuario y confiabilidad
 

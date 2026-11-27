@@ -25,11 +25,11 @@ MSD/
 
 | Día | Fecha | Temas | Lab |
 |---|---|---|---|
-| [1](clases/dia-1/) | 10/08 | Introducción, categorías de monitoreo, ¿por qué fallan las cosas?, métricas | [Monitoreo en Internet](labs/dia1-internet/) |
-| [2](clases/dia-2/) | 24/08 | SNMP, Stack TI (parte 1), logs | [Zabbix, parte 1](labs/zabbix/) |
-| [3](clases/dia-3/) | 31/08 | Perspectiva del usuario, métricas de negocio, centralización de alertas (MoM) | [Zabbix, parte 2](labs/zabbix/) |
-| [4](clases/dia-4/) | 07/09 | Sesiones y trazas, OpenTelemetry, MoM (parte 2) | [OpenTelemetry: trazas](labs/otel-collector/) |
-| [5](clases/dia-5/) | 14/09 | SRE, algoritmos (baseline, anomalías, forecasting), capacity planning, observabilidad | [OTel Demo: recorrido](labs/otel-telescope/) |
+| [1](clases/dia-1/) | 10/08 | Introducción, categorías de monitoreo, ¿por qué fallan las cosas?, métricas | [Monitoreo en Internet](labs/Lab1-dia1-internet/) |
+| [2](clases/dia-2/) | 24/08 | SNMP, Stack TI (parte 1), logs | [Zabbix, parte 1](labs/Lab2-zabbix/) |
+| [3](clases/dia-3/) | 31/08 | Perspectiva del usuario, métricas de negocio, centralización de alertas (MoM) | [Zabbix, parte 2](labs/Lab2-zabbix/) |
+| [4](clases/dia-4/) | 07/09 | Sesiones y trazas, OpenTelemetry, MoM (parte 2) | [OpenTelemetry: trazas](labs/Lab3-otel-collector/) |
+| [5](clases/dia-5/) | 14/09 | SRE, algoritmos (baseline, anomalías, forecasting), capacity planning, observabilidad | [OTel Demo: recorrido](labs/Lab4-otel-telescope/) |
 | [6](clases/dia-6/) | 28/09 | Chaos Engineering, empresas, AIOps | — |
 | [7](clases/dia-7/) | 05/10 | Visitas de empresas: responsables de monitoreo y operaciones de retail, energía y banca | — |
 | [8](clases/dia-8/) | 19/10 | Landscape de herramientas, analistas de mercado, agentes y monitoreo | — |
