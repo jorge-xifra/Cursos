@@ -7,7 +7,7 @@ La idea de publicarlo es que cualquiera pueda **reutilizarlo, adaptarlo y mejora
 ## Para quién es
 
 - **Alumnos:** último año de la Licenciatura en Ciencias de la Computación. Se asume que ya cursaron Teoría de las Comunicaciones (plan viejo) o Redes de Comunicaciones y Cómputo Distribuidos (plan nuevo).
-- **Formato original:** 8 clases presenciales de 3 hs (teoría + laboratorio), ~30 alumnos, y un examen final escrito.
+- **Formato original:** 8 clases presenciales de 3 hs (teoría + laboratorio), y un examen final escrito.
 - **Stack:** open source (Zabbix, Prometheus, Grafana, OpenTelemetry, Jaeger, OpenSearch), con referencias a herramientas comerciales y al landscape de la CNCF.
 
 ## Contenido
