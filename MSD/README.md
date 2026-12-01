@@ -14,7 +14,7 @@ La idea de publicarlo es que cualquiera pueda **reutilizarlo, adaptarlo y mejora
 
 ```
 MSD/
-├── clases/        slides de cada día (PDF)
+├── clases/        slides de cada día (PDF + PPTX editable)
 ├── labs/          guías de laboratorio para alumnos
 ├── examen/        examen final tomado (dos temas) y respuestas de referencia
 ├── backstage/     cómo reproducir los entornos de laboratorio (en construcción)
