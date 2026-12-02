@@ -10,6 +10,13 @@ La idea de publicarlo es que cualquiera pueda **reutilizarlo, adaptarlo y mejora
 - **Formato original:** 8 clases presenciales de 3 hs (teoría + laboratorio), y un examen final escrito.
 - **Stack:** open source (Zabbix, Prometheus, Grafana, OpenTelemetry, Jaeger, OpenSearch), con referencias a herramientas comerciales y al landscape de la CNCF.
 
+## Programa
+
+- **Objetivo:** entender por qué fallan los sistemas distribuidos y cómo se detectan, diagnostican y previenen esas fallas, desde el monitoreo clásico hasta la observabilidad, SRE y AIOps.
+- **Cursada:** un bimestre, 8 clases semanales de 3 hs (2 hs de teoría + 1 h de laboratorio), presencial.
+- **Evaluación:** examen final escrito e individual: 20 preguntas de múltiple choice + 6 preguntas abiertas.
+- **Programa y aula completa:** [Campus Exactas](https://campus.exactas.uba.ar/course/view.php?id=952). En la pantalla de ingreso, tocá **"Entrar como persona invitada"**.
+
 ## Contenido
 
 ```
