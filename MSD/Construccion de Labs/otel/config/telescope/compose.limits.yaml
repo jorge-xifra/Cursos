@@ -1,0 +1,31 @@
+services:
+  opensearch:
+    deploy: {resources: {limits: {memory: 3G}}}
+  load-generator:
+    deploy: {resources: {limits: {memory: 2G}}}
+  kafka:
+    deploy: {resources: {limits: {memory: 1500M}}}
+  frontend:
+    deploy: {resources: {limits: {memory: 512M}}}
+  frontend-proxy:
+    deploy: {resources: {limits: {memory: 256M}}}
+  checkout:
+    deploy: {resources: {limits: {memory: 128M}}}
+  product-catalog:
+    deploy: {resources: {limits: {memory: 128M}}}
+  jaeger:
+    deploy: {resources: {limits: {memory: 2G}}}
+  grafana:
+    deploy: {resources: {limits: {memory: 1500M}}}
+  otel-collector:
+    deploy: {resources: {limits: {memory: 512M}}}
+  prometheus:
+    deploy: {resources: {limits: {memory: 1G}}}
+  ad:
+    deploy: {resources: {limits: {memory: 768M}}}
+  fraud-detection:
+    deploy: {resources: {limits: {memory: 768M}}}
+  accounting:
+    deploy: {resources: {limits: {memory: 512M}}}
+  flagd-ui:
+    deploy: {resources: {limits: {memory: 384M}}}

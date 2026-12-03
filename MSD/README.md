@@ -24,7 +24,7 @@ MSD/
 ├── clases/        slides de cada día (PDF + PPTX editable)
 ├── labs/          guías de laboratorio para alumnos
 ├── examen/        examen final tomado (dos temas) y respuestas de referencia
-├── backstage/     cómo reproducir los entornos de laboratorio (en construcción)
+├── Construccion de Labs/   cómo se armaron los entornos de Zabbix y OpenTelemetry, y qué se rompió
 └── LECTURAS.md    lecturas y reportes recomendados, por día
 ```
 
@@ -44,7 +44,7 @@ MSD/
 
 ## Cómo usarlo
 
-- **Para dictar la materia:** las slides siguen el orden en que se dieron las clases. Los labs de Zabbix y OpenTelemetry necesitan un servidor compartido; en [`backstage/`](backstage/) está (o va a estar) cómo armarlo.
+- **Para dictar la materia:** las slides siguen el orden en que se dieron las clases. Los labs de Zabbix y OpenTelemetry necesitan un servidor compartido; en [`Construccion de Labs/`](Construccion%20de%20Labs/) está cómo armarlos.
 - **Para estudiar por tu cuenta:** el lab del Día 1 no necesita infraestructura. El de OTel Demo lo podés levantar en tu máquina con Docker (ver la [documentación oficial](https://opentelemetry.io/docs/demo/)).
 - Las guías de lab traen las IPs del entorno de la facultad. Reemplazalas por las de tu entorno.
 
