@@ -21,8 +21,8 @@ En la práctica del 31/08, unos 30 alumnos crearon hosts, templates y reglas de 
 ### Arreglo (04/09, 22:56)
 `CacheSize=256M` en `/etc/zabbix/zabbix_server.conf`, con backup previo, y restart. El server arrancó limpio y volvió a recolectar. **Se perdieron los datos del 31/08 al 04/09.**
 
-### Agravante descubierto después
-Decenas de alumnos dieron de alta el **propio servidor compartido** como host suyo. El servidor terminó consultándose a sí mismo ~35 veces en paralelo (281 items de "Load average" en unos 90 hosts, todos con los mismos valores). El monitoreo generaba la carga que después tenía que monitorear.
+### Agravante, por diseño del lab
+En la Actividad 2, cada alumno crea su host `Alumno_XX-Server` apuntando **al propio servidor Zabbix**, porque era la única máquina disponible para monitorear. Con ~35 alumnos, el servidor se consultaba a sí mismo ~35 veces en paralelo (281 items de "Load average" en unos 90 hosts, todos con los mismos valores), y cada copia del template sumaba items al configuration cache. El monitoreo generaba la carga que después tenía que monitorear. No fue un error de los alumnos: es un costo del diseño que hay que dimensionar, o evitar dándole a cada alumno un objetivo propio.
 
 ### Lecciones
 - **Hubo indicador temprano y se ignoró:** el trigger del 75% avisó antes de la caída.

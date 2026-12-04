@@ -152,7 +152,7 @@ Estos valores salieron de los [incidentes](incidentes.md). Aplicalos **antes** d
 Otros consejos:
 - **Configurá una notificación real** (por mail, por ejemplo) sobre los triggers internos del servidor: `zabbix[rcache,buffer,pused]` > 60% y espacio en disco. En los dos incidentes el trigger se disparó a tiempo y no avisó a nadie.
 - **Cuidado con los templates de items HTTP agent** (por ejemplo, el de Proxmox) contra hosts que pueden estar apagados, como las máquinas de casa de los alumnos. No tienen la lógica de "host no disponible": cada item reintenta solo, para siempre, y llenan el log.
-- **Pedí a los alumnos que no den de alta el servidor compartido como host propio.** Decenas de alumnos lo agregaron y el servidor terminó consultándose a sí mismo ~35 veces en paralelo.
+- **Tené en cuenta el costo de que todos monitoreen la misma máquina.** En la Actividad 2, cada alumno crea su host `Alumno_XX-Server` apuntando al propio servidor Zabbix, porque era el único disponible. Con 35 alumnos, el servidor se consultaba a sí mismo ~35 veces en paralelo, con el template Linux completo cada vez. Para la próxima edición, alternativas posibles: darle a cada alumno un objetivo propio (un contenedor o una VM chica), repartirlos entre pocos objetivos compartidos, o usar un template más liviano con intervalos más largos para esa actividad.
 - Para deshabilitar hosts usá el frontend (o un Maintenance con "No data collection"), nunca un `UPDATE` directo a la base.
 - `CacheSize` y los demás parámetros vienen comentados con `# ` (numeral + espacio), así que un `sed` ingenuo no los encuentra. Editá a mano o por número de línea.
 
