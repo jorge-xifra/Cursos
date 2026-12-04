@@ -1,6 +1,7 @@
 # Construcción de Labs
 
-Cómo se armaron los entornos de laboratorio de la materia, qué se rompió durante la cursada y cómo se arregló. Está pensado para quien quiera volver a montarlos, en la facultad o en su casa.
+Cómo se armaron los entornos de laboratorio de la materia, qué se rompió durante la cursada y cómo se arregló (Todo con ayuda de mi amigo Claudio ;-) )
+Está pensado para quien quiera volver a montarlos, en la facultad o en su casa.
 
 | Carpeta | Entorno | Labs que lo usan |
 |---|---|---|
@@ -18,12 +19,12 @@ Dos VMs Debian 13 sobre Proxmox, en la red de la facultad:
 
 En las guías, las IPs reales aparecen como `<IP_ZABBIX>` y `<IP_OTEL>`.
 
-## Lo que aprendimos (y conviene leer antes de empezar)
+## Lo que aprendí (y ayuda leer antes de empezar)
 
-- **Treinta alumnos sobre un servidor compartido es una prueba de carga.** Los dos incidentes graves de Zabbix los causó la propia práctica. Dimensioná antes de cada clase, no después.
-- **La detección funcionó siempre; lo que faltó fue el canal.** Los triggers de capacidad se dispararon a tiempo en todos los casos, pero no avisaban a nadie. Configurá una notificación real antes de la primera clase.
+- **Treinta alumnos sobre un servidor compartido es una prueba de carga.** Los dos incidentes graves de Zabbix los causó la propia práctica. 
+- **La detección funcionó siempre; lo que faltó fue el canal.** Los triggers de capacidad (internos) se dispararon a tiempo en todos los casos, pero no avisaban. Configurar una notificación real antes de la primera clase.  Igual nada grave. 
 - **Las configuraciones por defecto están pensadas para una laptop**, no para un aula: caches de Zabbix, límites de memoria de los contenedores del Demo y retención de datos.
-- Cada carpeta tiene un `incidentes.md` con los postmortems: síntomas, causa raíz, arreglo y lección. Sirven como casos reales para las clases de Capacity Planning y RCA.
+- Cada carpeta tiene un `incidentes.md` con los postmortems: síntomas, causa raíz, arreglo y lección. Eventualmente sirven como casos reales para las clases de Capacity Planning y RCA.
 
 ## No está en el repo (a propósito)
 
