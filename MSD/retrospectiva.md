@@ -92,10 +92,11 @@ Para cada herramienta: probar la versión nueva en una VM aparte, revisar los la
 - [ ] Si se cambia de versión, probar el `config.yaml` del Día 4 y el `otelcol-config-extras.yml` del Demo.
 
 **OpenTelemetry Demo / Telescope** (en 2026: `main` de julio, entre la 2.2.0 y la 3.0.0)
-- [ ] Probar la 3.x (ya había una VM de prueba con la 3.0.0) y revisar las guías de los Días 5 y 8.
+- [ ] Probar la última 3.x y revisar las guías de los Días 5 y 8. La 3.0.0 quedó marcada como problemática: usar la 3.1.0 o una posterior (la VM de prueba tenía la 3.0.0).
 - [ ] Novedades que pueden valer la pena:
   - **Demo de IA agéntica:** un agente LangGraph con herramientas MCP y caché de respuestas del LLM, instrumentado de punta a punta con OpenTelemetry (convenciones `gen_ai.*`). Sirve para la clase de agentes: cómo se ve una traza de un agente.
-  - **k6 en lugar de Locust:** el load generator pasa de 1500 MiB a 512 MiB, y deja de haber Chromium.
+  - **Load generator:** la 3.0 lo pasó a k6, pero **la 3.1 volvió a Locust** por un problema de licencias de una dependencia. Hay que revisar si el usuario con navegador (Chromium) sigue comiéndose un core y si conviene dejarlo.
+  - **Flags nuevas:** `aiSlowResponse` (LLM lento) y `aiRunawayAgent` (agente en loop), `productCatalogLockContention` y `emitRawPii` (datos personales en checkout/payment, apagada por defecto). Además, el flagd-ui trae un **scheduler que activa flags al azar**, útil para el simulacro de incidentes.
   - **Profiling continuo**, el "cuarto pilar".
   - Atributos `app.*` renombrados a `demo.*`: revisar que las búsquedas de los labs sigan funcionando.
   - Revisar `compose.limits.yaml` contra los servicios nuevos, y las 14 feature flags.
