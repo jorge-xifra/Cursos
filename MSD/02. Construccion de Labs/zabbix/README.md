@@ -1,6 +1,6 @@
 # Lab Zabbix: construcción del servidor
 
-Servidor Zabbix compartido por todo el curso: cada alumno tiene su usuario, su host group y permisos para ver el trabajo de los demás sin poder tocarlo. Se usó en los labs de los Días 2 y 3 ([guías de alumno](../../labs/Lab2-zabbix/)).
+Servidor Zabbix compartido por todo el curso: cada alumno tiene su usuario, su host group y permisos para ver el trabajo de los demás sin poder tocarlo. Se usó en los labs de los Días 2 y 3 ([guías de alumno](../../03.%20Labs/Lab2-zabbix/)).
 
 - **Versión:** Zabbix 7.0 LTS con Zabbix Agent 2, sobre Debian 13 (Trixie).
 - **VM:** `zabbixmsd`, ~4 GB de RAM. Particiones: `/` 6 GB, `/var` 2,5 GB, `/srv` 30 GB.

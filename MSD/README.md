@@ -21,30 +21,31 @@ La idea de publicarlo es que cualquiera pueda **reutilizarlo, adaptarlo y mejora
 
 ```
 MSD/
-├── clases/        slides de cada día (PDF + PPTX editable)
-├── labs/          guías de laboratorio para alumnos
-├── examen/        examen final tomado (dos temas) y respuestas de referencia
-├── Construccion de Labs/   cómo se armaron los entornos de Zabbix y OpenTelemetry, y qué se rompió
-└── LECTURAS.md    lecturas y reportes recomendados, por día
+├── 01. Clases/                slides de cada día (PDF + PPTX editable)
+├── 02. Construccion de Labs/  cómo se armaron los entornos de Zabbix y OpenTelemetry, y qué se rompió
+├── 03. Labs/                  guías de laboratorio para alumnos
+├── 04. Examen/                examen final tomado (dos temas) y respuestas de referencia
+├── LECTURAS.md                lecturas y reportes recomendados, por día
+└── retrospectiva.md           qué funcionó, qué no y qué cambiar, con los resultados de la encuesta
 ```
 
 ### Clases
 
 | Día | Fecha | Temas | Lab |
 |---|---|---|---|
-| [1](clases/dia-1/) | 10/08 | Introducción, categorías de monitoreo, ¿por qué fallan las cosas?, métricas | [Monitoreo en Internet](labs/Lab1-dia1-internet/) |
-| [2](clases/dia-2/) | 24/08 | SNMP, Stack TI (parte 1), logs | [Zabbix, parte 1](labs/Lab2-zabbix/) |
-| [3](clases/dia-3/) | 31/08 | Perspectiva del usuario, métricas de negocio, centralización de alertas (MoM) | [Zabbix, parte 2](labs/Lab2-zabbix/) |
-| [4](clases/dia-4/) | 07/09 | Sesiones y trazas, OpenTelemetry, MoM (parte 2) | [OpenTelemetry: trazas](labs/Lab3-otel-collector/) |
-| [5](clases/dia-5/) | 14/09 | SRE, algoritmos (baseline, anomalías, forecasting), capacity planning, observabilidad | [OTel Demo: recorrido](labs/Lab4-otel-telescope/) |
-| [6](clases/dia-6/) | 28/09 | Chaos Engineering, empresas, AIOps | — |
-| [7](clases/dia-7/) | 05/10 | Visitas de empresas: responsables de monitoreo y operaciones de retail, energía y banca | — |
-| [8](clases/dia-8/) | 19/10 | Landscape de herramientas, analistas de mercado, agentes y monitoreo | — |
-| [Examen](examen/2026-2C/) | 26/10 | 20 preguntas de múltiple choice + 6 preguntas abiertas, dos temas equivalentes | — |
+| [1](01.%20Clases/dia-1/) | 10/08 | Introducción, categorías de monitoreo, ¿por qué fallan las cosas?, métricas | [Monitoreo en Internet](03.%20Labs/Lab1-dia1-internet/) |
+| [2](01.%20Clases/dia-2/) | 24/08 | SNMP, Stack TI (parte 1), logs | [Zabbix, parte 1](03.%20Labs/Lab2-zabbix/) |
+| [3](01.%20Clases/dia-3/) | 31/08 | Perspectiva del usuario, métricas de negocio, centralización de alertas (MoM) | [Zabbix, parte 2](03.%20Labs/Lab2-zabbix/) |
+| [4](01.%20Clases/dia-4/) | 07/09 | Sesiones y trazas, OpenTelemetry, MoM (parte 2) | [OpenTelemetry: trazas](03.%20Labs/Lab3-otel-collector/) |
+| [5](01.%20Clases/dia-5/) | 14/09 | SRE, algoritmos (baseline, anomalías, forecasting), capacity planning, observabilidad | [OTel Demo: recorrido](03.%20Labs/Lab4-otel-telescope/) |
+| [6](01.%20Clases/dia-6/) | 28/09 | Chaos Engineering, empresas, AIOps | — |
+| [7](01.%20Clases/dia-7/) | 05/10 | Visitas de empresas: responsables de monitoreo y operaciones de retail, energía y banca | — |
+| [8](01.%20Clases/dia-8/) | 19/10 | Landscape de herramientas, analistas de mercado, agentes y monitoreo | — |
+| [Examen](04.%20Examen/2026-2C/) | 26/10 | 20 preguntas de múltiple choice + 6 preguntas abiertas, dos temas equivalentes | — |
 
 ## Cómo usarlo
 
-- **Para dictar la materia:** las slides siguen el orden en que se dieron las clases. Los labs de Zabbix y OpenTelemetry necesitan un servidor compartido; en [`Construccion de Labs/`](Construccion%20de%20Labs/) está cómo armarlos.
+- **Para dictar la materia:** las slides siguen el orden en que se dieron las clases. Los labs de Zabbix y OpenTelemetry necesitan un servidor compartido; en [`02. Construccion de Labs/`](02.%20Construccion%20de%20Labs/) está cómo armarlos.
 - **Para estudiar por tu cuenta:** el lab del Día 1 no necesita infraestructura. El de OTel Demo lo podés levantar en tu máquina con Docker (ver la [documentación oficial](https://opentelemetry.io/docs/demo/)).
 - Las guías de lab traen las IPs del entorno de la facultad. Reemplazalas por las de tu entorno.
 

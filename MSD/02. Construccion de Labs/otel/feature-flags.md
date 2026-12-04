@@ -29,7 +29,7 @@ El OpenTelemetry Demo trae 14 feature flags (en flagd, desde `/feature/`) para p
 
 ## Casos usados en el simulacro (Día 8, 19/10/2026)
 
-En este orden: **productCatalogFailure**, **cartFailure 100%**, **kafkaQueueProblems**, **adHighCpu** y **paymentFailure 25%**. Las notas del orador de las slides del [Día 8](../../clases/dia-8/) tienen el guion de cada caso. Con poco tráfico, paymentFailure al 25% midió ~35%.
+En este orden: **productCatalogFailure**, **cartFailure 100%**, **kafkaQueueProblems**, **adHighCpu** y **paymentFailure 25%**. Las notas del orador de las slides del [Día 8](../../01.%20Clases/dia-8/) tienen el guion de cada caso. Con poco tráfico, paymentFailure al 25% midió ~35%.
 
 Candidatos para la próxima edición: **intlShippingSlowdown** (el p95 miente), **paymentUnreachable** (el que más errores tiene no es el culpable) e **imageSlowLoad** (RUM vs. backend).
 

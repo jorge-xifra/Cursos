@@ -4,8 +4,8 @@ Una sola VM con Docker (`opentelemetrymsd`) sirvió para dos cosas:
 
 | Parte | Labs | Qué corre |
 |---|---|---|
-| **A. Collector compartido** | Día 4 ([guía](../../labs/Lab3-otel-collector/)) | Un `otelcol-contrib` standalone al que los alumnos envían trazas desde sus propios servicios |
-| **B. Telescope** (OpenTelemetry Demo) | Día 5 ([guía](../../labs/Lab4-otel-telescope/)) y simulacro de incidentes del Día 8 | La tienda "Astronomy Shop" del [OpenTelemetry Demo](https://opentelemetry.io/docs/demo/), con Jaeger, Prometheus, Grafana y OpenSearch |
+| **A. Collector compartido** | Día 4 ([guía](../../03.%20Labs/Lab3-otel-collector/)) | Un `otelcol-contrib` standalone al que los alumnos envían trazas desde sus propios servicios |
+| **B. Telescope** (OpenTelemetry Demo) | Día 5 ([guía](../../03.%20Labs/Lab4-otel-telescope/)) y simulacro de incidentes del Día 8 | La tienda "Astronomy Shop" del [OpenTelemetry Demo](https://opentelemetry.io/docs/demo/), con Jaeger, Prometheus, Grafana y OpenSearch |
 
 **VM:** Debian 13, Docker, **8 vCPU / 16 GB de RAM**. Empezó con 4 vCPU / 9,7 GB y no alcanzó (ver [incidentes](incidentes.md)).
 
@@ -207,7 +207,7 @@ En 2026 quedaron identificadas pero **no se aplicaron**: el `.env.override` de l
 - Un sistema sano no tiene tasa de error cero: hay ~6 errores por hora del stream gRPC contra flagd.
 
 **Día 8 (simulacro de incidentes con feature flags)**
-- No hay guía para alumnos: el simulacro se conduce desde las slides del [Día 8](../../clases/dia-8/), que tienen en las notas del orador el setup, los tiempos y qué mirar en cada caso. Los alumnos investigan sin saber qué flag está activa, y se revela al final.
+- No hay guía para alumnos: el simulacro se conduce desde las slides del [Día 8](../../01.%20Clases/dia-8/), que tienen en las notas del orador el setup, los tiempos y qué mirar en cada caso. Los alumnos investigan sin saber qué flag está activa, y se revela al final.
 - Antes de usar cualquier flag, leé [feature-flags.md](feature-flags.md). Varias no hacen lo que dice su nombre, y dos directamente no hacen nada.
 - **En Jaeger, buscar por `error=true` devuelve 0 resultados**, porque el status de OTLP es un campo y no un atributo indexado. Lo que sí funciona es Service + Operation y leer el indicador "N Errors", o `Min Duration`.
 
