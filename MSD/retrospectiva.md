@@ -5,7 +5,7 @@
 ## La cursada en números
 
 - **8 clases** de 3 horas, del 10/08 al 19/10, más el examen final escrito del 26/10.
-- **~30 alumnos** del último año de la Licenciatura en Ciencias de la Computación.
+- **~30 alumnos** del último año de la Licenciatura en Ciencias de la Computación. Empezaron ~40 y terminaron ~30, algo que parece ser normal en esta etapa de la carrera.
 - **5 laboratorios** sobre herramientas reales: monitoreo en Internet (DownDetector, ThousandEyes), Zabbix (2 partes), OpenTelemetry (trazas) y el OpenTelemetry Demo (recorrido y simulacro de incidentes).
 - **1 clase con invitados** de la industria: retail, energía y banca, más una charla sobre Chaos Engineering. También hubo una visita a la UTI, el área de infraestructura de la facultad.
 - Los feriados y los paros dejaron algún tramo de hasta dos semanas sin clase.
