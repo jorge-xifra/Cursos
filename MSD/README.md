@@ -23,7 +23,7 @@ La idea de publicarlo es que cualquiera pueda **reutilizarlo, adaptarlo y mejora
 MSD/
 ├── 01. Clases/                slides de cada día (PDF + PPTX editable)
 ├── 02. Construccion de Labs/  cómo se armaron los entornos de Zabbix y OpenTelemetry, y qué se rompió
-├── 03. Labs/                  guías de laboratorio para alumnos
+├── 03. Labs/                  guías de laboratorio para alumnos (PDF + Word editable)
 ├── 04. Examen/                examen final tomado (dos temas) y respuestas de referencia
 ├── LECTURAS.md                lecturas y reportes recomendados, por día
 └── retrospectiva.md           qué funcionó, qué no y qué cambiar, con los resultados de la encuesta
