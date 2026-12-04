@@ -90,12 +90,18 @@ chmod 644 /var/otel-lab/collector.log
 
 ## B. Telescope (OpenTelemetry Demo, Días 5 y 8)
 
-**Versión:** los labs se validaron entre agosto y septiembre de 2026 con la rama `main` del Demo (imágenes `latest-*` de ese momento, posteriores a la 2.2.0). Para reproducirlo, lo más seguro es fijar una versión y revisar los labs contra ella. Para la 3.x, ver la sección [Migración a 3.x](#migración-a-3x).
+**Versión usada en 2026:** rama `main` del Demo en el commit **`0a1e179b`** (09/07/2026), es decir, **2.2.0 + 449 commits** (`git describe`: `2.2.0-449-g0a1e179b`). Es posterior a la 2.2.0 y anterior a la 3.0.0 (28/07/2026): ya trae `opamp-server`, pero el load generator sigue siendo Locust.
+
+Ojo con las imágenes: en el `.env`, `IMAGE_VERSION=2.2.0` es engañoso, porque lo que manda es `DEMO_VERSION=latest`. Los contenedores corrieron con las imágenes `ghcr.io/open-telemetry/demo:latest-*` bajadas a mediados de julio. Hoy `latest` apunta a otra versión.
+
+Para reproducir el mismo entorno:
 
 ```bash
 git clone https://github.com/open-telemetry/opentelemetry-demo.git
-cd opentelemetry-demo     # git checkout <versión>
+cd opentelemetry-demo && git checkout 0a1e179b
 ```
+
+Las imágenes `latest-*` de esa fecha ya no se pueden bajar con ese nombre. Para una réplica estable conviene fijar una versión publicada (la **2.2.0** o la **3.x**) en `DEMO_VERSION` y revisar los labs contra ella. Para la 3.x, ver la sección [Migración a 3.x](#migración-a-3x).
 
 Componentes que corrían durante la cursada:
 
@@ -219,6 +225,7 @@ El Demo 3.0.0 salió el 28/07/2026. Probado en una VM de pruebas, falta validarl
 ## Exportar también a un backend externo (opcional)
 
 Durante la cursada, el Collector del Demo enviaba además todo a **Honeycomb**, para comparar con una herramienta comercial. Se hace en [`otelcol-config-extras.yml`](config/telescope/otelcol-config-extras.yml), que va en `src/otel-collector/` y el Demo carga al final.
+No fue usado en la cursada 2026. 
 
 Ojo: el Collector **reemplaza** las listas de exporters en lugar de sumarlas. Si no repetís los exporters originales (`otlp_grpc/jaeger`, `span_metrics`, `otlp_http/prometheus`, `opensearch`, `debug`), Jaeger, Prometheus y OpenSearch se quedan sin datos. La API key va donde dice `<HONEYCOMB_API_KEY>`.
 

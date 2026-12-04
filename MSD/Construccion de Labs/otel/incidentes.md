@@ -1,6 +1,6 @@
 # Incidentes de la VM de OpenTelemetry (2026)
 
-Tres casos en la VM del Demo, todos con datos propios de Zabbix y del servidor. Juntos forman una clase completa de capacity planning: dos son de límites de memoria de contenedores y el tercero es de falta de retención.
+Tres casos en la VM del Demo, todos con datos propios de Zabbix y del servidor. Juntos podrian formar una clase completa de capacity planning: dos son de límites de memoria de contenedores y el tercero es de falta de retención.
 
 ---
 
