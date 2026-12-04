@@ -70,13 +70,39 @@ Hay tres caminos para darles más lugar a los laboratorios, cada uno con su cost
 | Labs que se puedan terminar en casa (instructivo o acceso remoto) | Es lo más pedido y resuelve el problema de quienes trabajan | Hay que exponer o replicar el entorno, y el soporte se complica |
 | Entregable o TP final en lugar del examen | Lo piden varios y aprovecha los labs ya armados | Cambia la evaluación y aumenta el tiempo de corrección |
 
-**Usar los incidentes del propio laboratorio como material de clase.** El servidor Zabbix caído, los discos llenos y el swap por límites de contenedores son casos reales, con datos propios, para las clases de Capacity Planning y RCA. Están documentados en [Construccion de Labs](02.%20Construccion%20de%20Labs/).
+
 
 Del lado de la infraestructura, las lecciones están en [Construccion de Labs](02.%20Construccion%20de%20Labs/): dimensionar antes de la primera práctica, configurar un canal real de alertas y definir la retención de datos.
+
+### Actualizar el stack de los labs
+
+Para cada herramienta: probar la versión nueva en una VM aparte, revisar los labs contra ella y recién después tocar el entorno del curso.
+
+**Zabbix 8.0 LTS** (salió en noviembre de 2026; en 2026 usamos 7.0 LTS)
+- [ ] Probar en una VM de prueba.
+- [ ] Decidir si se migra el servidor actual o se instala uno nuevo. Instalar desde cero tiene la ventaja de arrancar con la base limpia y el dimensionamiento correcto desde el primer día.
+- [ ] Novedades que pueden valer la pena para la materia:
+  - **APM con OpenTelemetry:** el proxy recibe trazas por OTLP/gRPC, las guarda en ClickHouse y se pueden ver y usar en triggers. Podría unir los labs de Zabbix y de OTel.
+  - **Procesamiento de eventos complejos:** correlaciona eventos, separa causas de síntomas y reduce alertas duplicadas. Encaja con la clase de centralización de alertas y RCA.
+  - **Servidor MCP:** permite que agentes de IA consulten Zabbix respetando los permisos del usuario. Encaja con la clase de agentes.
+  - ClickHouse como base para el historial (rendimiento y espacio), export e import de dashboards y templates nuevos (Kubernetes, Proxmox VE, MariaDB, uso de APIs de LLMs).
+
+**OpenTelemetry Collector Contrib** (en 2026: v0.157.0 en el Día 4 y v0.155.0 dentro del Demo)
+- [ ] Ver la última versión y sus cambios incompatibles: el Collector sale cada pocas semanas y los cambios incompatibles son frecuentes.
+- [ ] Si se cambia de versión, probar el `config.yaml` del Día 4 y el `otelcol-config-extras.yml` del Demo.
+
+**OpenTelemetry Demo / Telescope** (en 2026: `main` de julio, entre la 2.2.0 y la 3.0.0)
+- [ ] Probar la 3.x (ya había una VM de prueba con la 3.0.0) y revisar las guías de los Días 5 y 8.
+- [ ] Novedades que pueden valer la pena:
+  - **Demo de IA agéntica:** un agente LangGraph con herramientas MCP y caché de respuestas del LLM, instrumentado de punta a punta con OpenTelemetry (convenciones `gen_ai.*`). Sirve para la clase de agentes: cómo se ve una traza de un agente.
+  - **k6 en lugar de Locust:** el load generator pasa de 1500 MiB a 512 MiB, y deja de haber Chromium.
+  - **Profiling continuo**, el "cuarto pilar".
+  - Atributos `app.*` renombrados a `demo.*`: revisar que las búsquedas de los labs sigan funcionando.
+  - Revisar `compose.limits.yaml` contra los servicios nuevos, y las 14 feature flags.
 
 ## Cómo se armó la materia
 
 - **El punto de partida:** lo que sabía por experiencia profesional contra lo que había que enseñar en una materia universitaria. La intersección es más chica de lo que parece.
 - **Uso intensivo de IA** (Claude, en mi caso) para armar las slides y los labs, y también para diagnosticar los incidentes de la infraestructura.
 - **Fuentes:** blogs técnicos, reportes de la industria (SRE Report, DORA) y analistas de mercado. Ver [LECTURAS.md](LECTURAS.md).
-- **Ayuda de Julián**, y de gente proactiva y con ideas nuevas.
+- **Ayuda de Muchas Personas**, que fueron revisando las versiones preliminares del curso y dando feedback
