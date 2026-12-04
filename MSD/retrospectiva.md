@@ -5,9 +5,9 @@
 ## La cursada en números
 
 - **8 clases** de 3 horas, del 10/08 al 19/10, más el examen final escrito del 26/10.
-- **~30 alumnos** del último año de la Licenciatura en Ciencias de la Computación. Empezaron ~40 y terminaron ~30, algo que parece ser normal en esta etapa de la carrera.
+- **~30 alumnos** del último año de la Licenciatura en Ciencias de la Computación. Empezaron ~40, terminaron ~30.
 - **5 laboratorios** sobre herramientas reales: monitoreo en Internet (DownDetector, ThousandEyes), Zabbix (2 partes), OpenTelemetry (trazas) y el OpenTelemetry Demo (recorrido y simulacro de incidentes).
-- **1 clase con invitados** de la industria: retail, energía y banca, más una charla sobre Chaos Engineering. También hubo una visita a la UTI, el área de infraestructura de la facultad.
+- **1 clase con invitados** de la industria: retail, energía y banca. También hubo una visita a la UTI, el área de infraestructura de la facultad.
 - Los feriados y los paros dejaron algún tramo de hasta dos semanas sin clase.
 
 ## Qué dijeron los alumnos
@@ -51,13 +51,11 @@ Logs y Chaos Engineering dividen opiniones: algunos los recortarían y otros los
 - **Labs con herramientas reales sobre infraestructura real**, y no simulaciones. Es lo más valorado.
 - **El simulacro de incidentes** del Día 8: los alumnos investigaban sin saber qué flag estaba activa, y se revelaba al final.
 - **Las charlas de la industria y la visita a la UTI**, con pedido explícito de mantenerlas y de darles más tiempo.
-- **Usar los incidentes del propio laboratorio como material de clase:** el servidor Zabbix caído, los discos llenos, el swap. Se pueden ver en [Construccion de Labs](02.%20Construccion%20de%20Labs/).
 
 ## Qué no funcionó
 
 - **Poco tiempo para los labs.** Es el reclamo más repetido: muchas veces quedaban entre 15 y 30 minutos, y había que elegir entre escuchar la teoría o hacer el lab. Algunas clases teóricas se estiraron y se comieron ese tiempo.
 - **Los labs solo se podían hacer en la facultad.** Al menos 10 comentarios piden poder terminarlos en casa, sobre todo quienes trabajan o viven lejos.
-- **El funcionamiento técnico de los labs** (3,9). Detrás de esa nota están los [incidentes](02.%20Construccion%20de%20Labs/): el servidor Zabbix estuvo 4 días caído después de la primera práctica, y la VM del Demo tuvo problemas de capacidad. En los dos casos, la carga la generó la propia práctica.
 - **Horario:** terminar cerca de las 22 pesa para quienes trabajan. Pasar la clase al viernes a la noche no parece una mejora clara.
 - **Slides:** para algunos tenían demasiada información, mientras otros pedían más detalle para estudiar en casa.
 - **El prerrequisito de Redes** parece poco necesario: promedio 4,1 sobre 10. Arquitectura de Sistemas Operativos podría alcanzar.
@@ -71,6 +69,8 @@ Hay tres caminos para darles más lugar a los laboratorios, cada uno con su cost
 | Más tiempo de lab en clase, recortando teoría (analistas, Stack TI, RUM) | No requiere infraestructura y coincide con lo que piden los alumnos | Compite con temas que igual valoran |
 | Labs que se puedan terminar en casa (instructivo o acceso remoto) | Es lo más pedido y resuelve el problema de quienes trabajan | Hay que exponer o replicar el entorno, y el soporte se complica |
 | Entregable o TP final en lugar del examen | Lo piden varios y aprovecha los labs ya armados | Cambia la evaluación y aumenta el tiempo de corrección |
+
+**Usar los incidentes del propio laboratorio como material de clase.** El servidor Zabbix caído, los discos llenos y el swap por límites de contenedores son casos reales, con datos propios, para las clases de Capacity Planning y RCA. Están documentados en [Construccion de Labs](02.%20Construccion%20de%20Labs/).
 
 Del lado de la infraestructura, las lecciones están en [Construccion de Labs](02.%20Construccion%20de%20Labs/): dimensionar antes de la primera práctica, configurar un canal real de alertas y definir la retención de datos.
 
