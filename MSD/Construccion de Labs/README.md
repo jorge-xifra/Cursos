@@ -1,7 +1,8 @@
 # Construcción de Labs
 
-Cómo se armaron los entornos de laboratorio de la materia, qué se rompió durante la cursada y cómo se arregló (Todo con ayuda de mi amigo Claudio ;-) )
+Cómo se armaron los entornos de laboratorio de la materia, qué se rompió durante la cursada y cómo se arregló (Todo con ayuda de mi amigo Claudio 😉 )
 Está pensado para quien quiera volver a montarlos.
+
 
 | Carpeta | Entorno | Labs que lo usan |
 |---|---|---|
