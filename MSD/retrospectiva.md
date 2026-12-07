@@ -1,18 +1,15 @@
 # Retrospectiva: primera edición (3er bimestre 2026)
 
-> Borrador. Junta los resultados de la encuesta de fin de curso, lo que pasó con los laboratorios y las notas sobre cómo se armó la materia.
-
 ## La cursada en números
 
 - **8 clases** de 3 horas, del 10/08 al 19/10, más el examen final escrito del 26/10.
 - **~30 alumnos** del último año de la Licenciatura en Ciencias de la Computación. Empezaron ~40, terminaron ~30.
 - **5 laboratorios** sobre herramientas reales: monitoreo en Internet (DownDetector, ThousandEyes), Zabbix (2 partes), OpenTelemetry (trazas) y el OpenTelemetry Demo (recorrido y simulacro de incidentes).
 - **1 clase con invitados** de la industria: retail, energía y banca. También hubo una visita a la UTI, el área de infraestructura de la facultad.
-- Los feriados y los paros dejaron algún tramo de hasta dos semanas sin clase.
 
 ## Qué dijeron los alumnos
 
-Encuesta anónima en el campus: **25 respuestas**, alrededor del 83% del curso.
+Encuesta anónima: **25 respuestas**, alrededor del 83% del curso.
 
 | Indicador | Promedio |
 |---|---|
@@ -44,7 +41,7 @@ Encuesta anónima en el campus: **25 respuestas**, alrededor del 83% del curso.
 
 Logs y Chaos Engineering dividen opiniones: algunos los recortarían y otros los ampliarían.
 
-**Temas nuevos pedidos:** Kubernetes y contenedores, herramientas comerciales, lenguajes de consulta (PromQL, LogQL), manejo de grandes volúmenes de métricas, diagnóstico asistido por IA y monitoreo de agentes y LLMs.
+**Temas nuevos pedidos:** Kubernetes y contenedores, herramientas comerciales, lenguajes de consulta (PromQL, LogQL), manejo de grandes volúmenes de métricas, diagnóstico asistido por IA y monitoreo de agentes y LLMs. (Obvio que es imposible agregar todo)
 
 ## Qué funcionó
 
