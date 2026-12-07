@@ -4,6 +4,20 @@ Material completo de la materia **Monitoreo de Sistemas Distribuidos**, dictada 
 
 La idea de publicarlo es que cualquiera pueda **reutilizarlo, adaptarlo y mejorarlo**: otros docentes, alumnos que quieran repasar, o equipos que necesiten una introducción ordenada al monitoreo y la observabilidad.
 
+## In English
+
+Complete material for **Distributed Systems Monitoring** (*Monitoreo de Sistemas Distribuidos*), a final-year undergraduate course in Computer Science at the University of Buenos Aires (FCEyN-UBA), first taught in 2026. **All content is in Spanish.**
+
+The course covers why distributed systems fail and how those failures are detected, diagnosed and prevented: from classic monitoring (metrics, thresholds, SNMP, logs) to observability, OpenTelemetry, SRE (SLIs, SLOs, error budgets), capacity planning, chaos engineering, and AIOps and AI agents.
+
+What you'll find here:
+- **Slides** for 8 three-hour classes (PDF and editable PPTX).
+- **Hands-on labs** with open-source tools: Zabbix, the OpenTelemetry Collector, and the OpenTelemetry Demo (Astronomy Shop) with Jaeger, Prometheus, Grafana and OpenSearch, including an incident simulation driven by feature flags.
+- **How the lab environments were built**, with configs, scripts and real postmortems of what broke during the course.
+- The **final exam** with reference answers, and a **retrospective** with the results of the student survey.
+
+Content is licensed under CC BY-SA 4.0, and code under MIT. Feedback and contributions are welcome.
+
 ## Para quién es
 
 - **Alumnos:** último año de la Licenciatura en Ciencias de la Computación. Se asume que ya cursaron Teoría de las Comunicaciones (plan viejo) o Redes de Comunicaciones y Cómputo Distribuidos (plan nuevo).
