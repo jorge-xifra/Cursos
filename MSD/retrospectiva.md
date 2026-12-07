@@ -16,21 +16,21 @@ Encuesta anónima en el campus: **25 respuestas**, alrededor del 83% del curso.
 
 | Indicador | Promedio |
 |---|---|
-| Recomendaría el curso (1-10) | **9,4**: 16 de 25 pusieron 10, ninguno menos de 7 |
-| Evaluación global (1-10) | **8,9** |
-| Claridad de las clases (1-5) | 4,8 |
-| Espacio para preguntar y participar (1-5) | 4,7 |
-| Material y slides (1-5) | 4,6 |
-| Guías de laboratorio (1-5) | 4,6 |
+| Funcionamiento técnico de los labs (1-5) | 3,9 |
 | Visita de la industria (1-5) | 4,5 |
-| **Funcionamiento técnico de los labs (1-5)** | **3,9**: la nota más baja |
+| Guías de laboratorio (1-5) | 4,6 |
+| Material y slides (1-5) | 4,6 |
+| Espacio para preguntar y participar (1-5) | 4,7 |
+| Claridad de las clases (1-5) | 4,8 |
+| Evaluación global (1-10) | 8,9 |
+| Recomendaría el curso (1-10) | 9,4 |
 
 **Duración y formato**
 - Duración total (8 clases): justa para 16, más larga para 9, más corta para nadie.
 - Teoría vs. práctica: bien para 14, **más laboratorio para 8** y más teoría para 3.
 - Dificultad de los labs: adecuada para 24 de 25.
 
-**Lo más valorado:** OpenTelemetry y trazas, IA y agentes, Zabbix y las charlas de la industria. El lab que más aprendizaje dejó fue el del **Astronomy Shop** (10 menciones), seguido por OpenTelemetry (9) y Zabbix (6). Varios dijeron que el último día, el del simulacro de incidentes, fue lo mejor del curso. También se valoró la preparación, los links y referencias, y que los labs usaran herramientas que se usan en la industria.
+**Lo más valorado:** OpenTelemetry y trazas, IA y agentes, Zabbix y las charlas de la industria. El lab que más aprendizaje dejó fue el del **Astronomy Shop** (10 menciones), seguido por OpenTelemetry (9) y Zabbix (6). Varios dijeron que el último día, el del simulacro de incidentes, fue lo mejor del curso.
 
 **Temas para ampliar**, como porcentaje de quienes respondieron sobre cada tema:
 - Lab de OpenTelemetry: 69%.
