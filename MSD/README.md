@@ -45,17 +45,17 @@ MSD/
 
 ### Clases
 
-| Día | Fecha | Temas | Lab |
-|---|---|---|---|
-| [1](01.%20Clases/dia-1/) | 10/08 | Introducción, categorías de monitoreo, ¿por qué fallan las cosas?, métricas | [Monitoreo en Internet](03.%20Labs/Lab1-dia1-internet/) |
-| [2](01.%20Clases/dia-2/) | 24/08 | SNMP, Stack TI (parte 1), logs | [Zabbix, parte 1](03.%20Labs/Lab2-zabbix/) |
-| [3](01.%20Clases/dia-3/) | 31/08 | Perspectiva del usuario, métricas de negocio, centralización de alertas (MoM) | [Zabbix, parte 2](03.%20Labs/Lab2-zabbix/) |
-| [4](01.%20Clases/dia-4/) | 07/09 | Sesiones y trazas, OpenTelemetry, MoM (parte 2) | [OpenTelemetry: trazas](03.%20Labs/Lab3-otel-collector/) |
-| [5](01.%20Clases/dia-5/) | 14/09 | SRE, algoritmos (baseline, anomalías, forecasting), capacity planning, observabilidad | [OTel Demo: recorrido](03.%20Labs/Lab4-otel-telescope/) |
-| [6](01.%20Clases/dia-6/) | 28/09 | Chaos Engineering, empresas, AIOps | — |
-| [7](01.%20Clases/dia-7/) | 05/10 | Visitas de empresas: responsables de monitoreo y operaciones de retail, energía y banca | — |
-| [8](01.%20Clases/dia-8/) | 19/10 | Landscape de herramientas, analistas de mercado, agentes y monitoreo | — |
-| [Examen](04.%20Examen/2026-2C/) | 26/10 | 20 preguntas de múltiple choice + 6 preguntas abiertas, dos temas equivalentes | — |
+| Día | Fecha | Temas | Lab | Video |
+|---|---|---|---|---|
+| [1](01.%20Clases/dia-1/) | 10/08 | Introducción, categorías de monitoreo, ¿por qué fallan las cosas?, métricas | [Monitoreo en Internet](03.%20Labs/Lab1-dia1-internet/) | [▶ Clase 1](https://youtu.be/mGyJ9DAtW-E) |
+| [2](01.%20Clases/dia-2/) | 24/08 | SNMP, Stack TI (parte 1), logs | [Zabbix, parte 1](03.%20Labs/Lab2-zabbix/) | — |
+| [3](01.%20Clases/dia-3/) | 31/08 | Perspectiva del usuario, métricas de negocio, centralización de alertas (MoM) | [Zabbix, parte 2](03.%20Labs/Lab2-zabbix/) | — |
+| [4](01.%20Clases/dia-4/) | 07/09 | Sesiones y trazas, OpenTelemetry, MoM (parte 2) | [OpenTelemetry: trazas](03.%20Labs/Lab3-otel-collector/) | — |
+| [5](01.%20Clases/dia-5/) | 14/09 | SRE, algoritmos (baseline, anomalías, forecasting), capacity planning, observabilidad | [OTel Demo: recorrido](03.%20Labs/Lab4-otel-telescope/) | — |
+| [6](01.%20Clases/dia-6/) | 28/09 | Chaos Engineering, empresas, AIOps | — | — |
+| [7](01.%20Clases/dia-7/) | 05/10 | Visitas de empresas: responsables de monitoreo y operaciones de retail, energía y banca | — | — |
+| [8](01.%20Clases/dia-8/) | 19/10 | Landscape de herramientas, analistas de mercado, agentes y monitoreo | — | — |
+| [Examen](04.%20Examen/2026-2C/) | 26/10 | 20 preguntas de múltiple choice + 6 preguntas abiertas, dos temas equivalentes | — | — |
 
 ## Cómo usarlo
 
